@@ -3,3 +3,6 @@ def is_valid_password(pw):
 
 def is_valid_username(un):
     return len(un) >= 5 and un.isalnum()
+
+def is_valid_email(email):
+    return "@" in email and "." in email
