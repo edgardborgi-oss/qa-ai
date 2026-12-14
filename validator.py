@@ -1,0 +1,5 @@
+def is_valid_password(pw):
+    return len(pw) >= 8 and any(c.isdigit() for c in pw)
+
+def is_valid_username(un):
+    return len(un) >= 5 and un.isalnum()
